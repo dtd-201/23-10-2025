@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register your account</title>
+  <link rel="stylesheet" href="./assets/css/register.css">
+</head>
+<body>
+  <div class="register-container">
+    <form id="register-form">
+      <h2>Register your account</h2>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your full name...">
+
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter a username..." autocomplete="username">
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" placeholder="Enter your email address...">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password..." autocomplete="new-password">
+
+      <label for="confirm-password">Confirm Password</label>
+      <input type="password" id="confirm-password" placeholder="Enter your password again..." autocomplete="new-password">
+
+      <button type="submit" class="signup-btn">Sign up</button>
+
+      <p class="signin-text">
+        Already have an account? <a href="#">Sign in.</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="./assets/js/register.js"></script>
+</body>
+</html>
